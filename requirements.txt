@@ -1,0 +1,7 @@
+tensorflow
+scikit-learn
+pandas
+mediapipe
+opencv-python
+pyttsx3
+requests
